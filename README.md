@@ -22,7 +22,7 @@ This copies `entry.png` to the output directory. The image is 1024×1024 PNG, dr
 
 ## Bounty
 
-https://make.fun/c/news-image-20261204
+[news-image-20261204 on make.fun](https://make.fun/c/news-image-20261204)
 
 ## License (MIT)
 
