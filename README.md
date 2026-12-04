@@ -20,6 +20,11 @@ Make the output folder once with `mkdir -p out`, then run `MAKEFUN_OUTPUT_DIR=ou
 
 This copies `entry.png` to the output directory. The image is 1024×1024 PNG, drawn with Pillow from the compose script kept outside this repository.
 
+## Verification
+
+The entry was run twice locally with identical output bytes, and the
+image was checked downscaled to 300 pixels wide for legibility.
+
 ## Bounty
 
 [news-image-20261204 on make.fun](https://make.fun/c/news-image-20261204)
