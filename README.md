@@ -16,9 +16,7 @@ One newspaper front page summing up the world's news of **Friday, 4 December 202
 
 ## How to run
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
-```
+Make the output folder once with `mkdir -p out`, then run `MAKEFUN_OUTPUT_DIR=out python3 main.py`.
 
 This copies `entry.png` to the output directory. The image is 1024×1024 PNG, drawn with Pillow from the compose script kept outside this repository.
 
@@ -26,6 +24,6 @@ This copies `entry.png` to the output directory. The image is 1024×1024 PNG, dr
 
 https://make.fun/c/news-image-20261204
 
-## License
+## License (MIT)
 
-MIT — see [LICENSE](LICENSE).
+The full text is in [LICENSE](LICENSE).
